@@ -1,16 +1,41 @@
-## Hi there 👋
+# Hi, I'm Ibrahim Khalil Suleiman 👋
 
-<!--
-**ibrahimSuleiman002/ibrahimSuleiman002** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### AI Engineer | Founder | Product Builder
 
-Here are some ideas to get you started:
+I'm a Nigerian technology enthusiast and AI Engineer focused on building practical solutions to real-world problems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy exploring artificial intelligence, developing software applications, designing systems, and transforming ideas into useful products.
+
+### 🚀 What I'm Working On
+
+- **RestaurantIQ:** A restaurant management system built with Python, Streamlit, and Supabase.
+- **Ziko Innovation:** Building an AI-assisted ride-hailing platform for tricycle transportation in Kano, Nigeria.
+- Exploring AI agents, automation, and intelligent application development.
+
+### 🛠️ Technologies & Tools
+
+- Python
+- Streamlit
+- Supabase
+- SQL
+- Git & GitHub
+- AI APIs and AI development tools
+
+### 🎯 Areas of Interest
+
+- Artificial Intelligence
+- AI Agent Systems
+- Software Development
+- System Design
+- Product Development
+- Automation
+
+### 📌 Featured Project
+
+**[RestaurantIQ](https://github.com/ibrahimSuleiman002/RestaurantIQ)**
+
+A modern restaurant management application designed to simplify restaurant operations.
+
+### 📫 Connect With Me
+
+- GitHub: [@ibrahimSuleiman002](https://github.com/ibrahimSuleiman002)
