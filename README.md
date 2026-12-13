@@ -1,8 +1,8 @@
 # Hi, I'm Ibrahim Khalil Suleiman 👋
 
-### AI Engineer | Founder | Product Builder
+### Full-Stack Developer | Founder | Product Builder
 
-I'm a Nigerian technology enthusiast and AI Engineer focused on building practical solutions to real-world problems.
+I'm a Nigerian technology enthusiast and a developer focused on building practical solutions to real-world problems.
 
 I enjoy exploring artificial intelligence, developing software applications, designing systems, and transforming ideas into useful products.
 
